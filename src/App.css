@@ -1,0 +1,23 @@
+:root {
+    --b-rad: 10px;
+}
+
+.wrapper {
+  height: 100%;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 2em;
+}
+
+.button {
+    border-radius: var(--b-rad);
+    border: none;
+    padding: 0.8em 1em;
+    margin-top: 0.5em;
+    background-color: var(--tg-theme-button-color);
+    color: var(--tg-theme-button-text-color);
+}
