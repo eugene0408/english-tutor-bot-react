@@ -14,12 +14,11 @@ export const loadUserSettings = async (userId) => {
   return response.data
 }
 
-export const saveUserSettings = async (updatedSettings) => {
+export const updateUserSettings = async (updatedSettings) => {
   try {
     await api.post('/api/settings/update', {
       user_id: Number(updatedSettings.userId),
       level: updatedSettings.level,
-      temperature_frontend: updatedSettings.temperature,
     })
     return true;
   } catch (error) {

@@ -1,13 +1,13 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import { SDKProvider } from '@tma.js/sdk-react';
-import './index.css'
-import App from './App.jsx'
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import { initTelegramApp } from './utils/telegram';
+import './index.css';
+import App from './App.jsx';
+
+initTelegramApp();
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <SDKProvider acceptCustomStyles>
-      <App />
-    </SDKProvider>
-  </StrictMode>,
-)
+    <App />
+  </StrictMode>
+);
