@@ -263,6 +263,20 @@
   border-radius: 999px;
 }
 
+.topic-state-message {
+  padding: 14px;
+  border-radius: 12px;
+  background-color: color-mix(in srgb, var(--app-surface) 88%, transparent);
+  border: 1px solid var(--app-border);
+  color: var(--app-hint);
+  font-size: 0.94rem;
+  text-align: center;
+}
+
+.topic-state-message--error {
+  color: var(--app-destructive);
+}
+
 .topic-item {
   position: relative;
   display: flex;
@@ -372,16 +386,17 @@
   box-shadow: 0 6px 18px color-mix(in srgb, var(--app-accent) 32%, transparent);
 }
 
-.btn-secondary:hover,
+.btn-secondary:hover:not(:disabled),
 .btn-primary:hover:not(:disabled) {
   filter: brightness(1.08);
 }
 
-.btn-secondary:active,
+.btn-secondary:active:not(:disabled),
 .btn-primary:active:not(:disabled) {
   transform: scale(0.98);
 }
 
+.btn-secondary:disabled,
 .btn-primary:disabled {
   opacity: 0.5;
   cursor: not-allowed;

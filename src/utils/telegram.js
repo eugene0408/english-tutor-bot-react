@@ -48,6 +48,18 @@ export function initTelegramApp() {
   }
 }
 
+export function getTelegramUser(sdkUser) {
+  if (sdkUser?.id) {
+    return sdkUser;
+  }
+
+  if (typeof window !== 'undefined') {
+    return window.Telegram?.WebApp?.initDataUnsafe?.user ?? null;
+  }
+
+  return null;
+}
+
 export function getUserDisplayName(user) {
   if (!user) {
     return 'UserName';
